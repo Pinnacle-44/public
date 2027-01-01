@@ -1,0 +1,9 @@
+82d975cef9e57aa0c2b610aebc2b8334e9bed5c3754ac235642fd05af96e2185  ./problems/WEEK2_QUEUE_DRAFT.md
+b60f4fa9e372b37d08919e60d9cd1a1f677ae73a2946b4b61d1b18e723bc66b8  ./hidden/SHA256SUMS
+1fa601e6bd4eec9a7aee6061fc16421fdebd88459fcd2d3bb1bfd222d8ffbe68  ./tools/grade.py
+3a24c3645e39f623408e887dc3ed38772fb81b4a05ffa6c06501cf9e5272cae7  ./tools/js_run.js
+e78b2ff7f1fb7c94fcdc5c08076ca922ee3dc0bdfa461ebbe761ed57a910d10c  ./tools/build.py
+07431021aadeba2358e49d42b4ed25efed8d70b0ad9d84302adeba490ba2d67d  ./bank.py
+a771da7149be6c2e59ae39054d76b675cfcc955ace72e1a1da726114748f683b  ./scratch/build_output.txt
+152a11bdc5535bbff64ce47196824288255e8235b09fa2853e0736f4380161ad  ./scratch/near_miss.py
+8fc4d518f29d577dbccf5474e2a81b2b1c06913ef954e765993ec94bb8fe9210  ./scratch/near_miss_output.txt

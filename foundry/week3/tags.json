@@ -1,0 +1,98 @@
+{
+ "W3-01": [
+  "strings",
+  "loops"
+ ],
+ "W3-02": [
+  "strings",
+  "lists"
+ ],
+ "W3-03": [
+  "strings",
+  "loops"
+ ],
+ "W3-04": [
+  "strings",
+  "loops",
+  "errors"
+ ],
+ "W3-05": [
+  "strings",
+  "lists",
+  "loops"
+ ],
+ "W3-06": [
+  "strings",
+  "lists"
+ ],
+ "W3-07": [
+  "lists",
+  "loops"
+ ],
+ "W3-08": [
+  "lists",
+  "loops"
+ ],
+ "W3-09": [
+  "lists",
+  "loops"
+ ],
+ "W3-10": [
+  "loops",
+  "errors"
+ ],
+ "W3-11": [
+  "loops",
+  "lists"
+ ],
+ "W3-12": [
+  "loops",
+  "lists"
+ ],
+ "W3-13": [
+  "strings",
+  "loops"
+ ],
+ "W3-14": [
+  "lists",
+  "loops"
+ ],
+ "W3-15": [
+  "lists",
+  "loops"
+ ],
+ "W3-16": [
+  "json",
+  "dicts",
+  "sets",
+  "sorting"
+ ],
+ "W3-17": [
+  "json",
+  "loops",
+  "dicts",
+  "errors"
+ ],
+ "W3-18": [
+  "json",
+  "dicts",
+  "errors"
+ ],
+ "W3-19": [
+  "json",
+  "dicts",
+  "strings"
+ ],
+ "W3-20": [
+  "json",
+  "dicts",
+  "sets",
+  "sorting"
+ ],
+ "W3-21": [
+  "json",
+  "dicts",
+  "errors",
+  "sorting"
+ ]
+}
